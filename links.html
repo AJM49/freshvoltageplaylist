@@ -45,6 +45,15 @@
   .card .go{margin-top:13px;font-size:13px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;}
   .card.fv .go{color:var(--gold);}
   .card.hc .go{color:var(--magenta);}
+  .share-row{margin-top:30px;width:100%;max-width:420px;text-align:center;}
+  .share-label{font-size:12.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);}
+  .share-btns{margin-top:12px;display:flex;flex-wrap:wrap;gap:9px;justify-content:center;}
+  .share-btns a,.share-btns button{
+    font:inherit;font-size:13.5px;font-weight:700;color:var(--text);text-decoration:none;
+    background:var(--card);border:1px solid var(--card-edge);border-radius:999px;
+    padding:9px 16px;cursor:pointer;transition:border-color .12s ease;
+  }
+  .share-btns a:hover,.share-btns button:hover{border-color:var(--gold);}
   footer{margin-top:38px;color:#5d5a6e;font-size:12.5px;text-align:center;line-height:1.6;}
 </style>
 </head>
@@ -65,6 +74,17 @@
       <p class="desc">The Momentum Chart — hip-hop &amp; K-pop Top 25 ranked by who's moving fastest, not just who's biggest. Heat Index, market traction, and a weekly machine-learning forecast.</p>
       <div class="go">Open Heat Check →</div>
     </a>
+  </div>
+
+  <div class="share-row">
+    <div class="share-label">Share Fresh Voltage</div>
+    <div class="share-btns">
+      <a href="https://twitter.com/intent/tweet?text=Fresh%20Voltage%20%E2%9A%A1%20%E2%80%94%20new%20underground%20heat%20every%20Monday.%20Emerging%20hip-hop%20%26%20R%26B%2C%20before%20they%20break.&url=https%3A%2F%2Ffreshvoltageplaylist.netlify.app%2F" target="_blank" rel="noopener">X</a>
+      <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffreshvoltageplaylist.netlify.app%2F" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://wa.me/?text=Fresh%20Voltage%20%E2%9A%A1%20%E2%80%94%20new%20underground%20heat%20every%20Monday.%20Emerging%20hip-hop%20%26%20R%26B%2C%20before%20they%20break.%20https%3A%2F%2Ffreshvoltageplaylist.netlify.app%2F" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="mailto:?subject=Fresh%20Voltage%20%E2%9A%A1%20%E2%80%94%20new%20underground%20heat%20every%20Monday&body=Fresh%20Voltage%20%E2%9A%A1%20%E2%80%94%20new%20underground%20heat%20every%20Monday.%20Emerging%20hip-hop%20%26%20R%26B%2C%20before%20they%20break.%0A%0Ahttps%3A%2F%2Ffreshvoltageplaylist.netlify.app%2F">Email</a>
+      <button id="fvCopyBtn" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('https://freshvoltageplaylist.netlify.app/').then(function(){var b=document.getElementById('fvCopyBtn');if(b){b.textContent='Copied \u2713';setTimeout(function(){b.textContent='Copy link'},2000)}})">Copy link</button>
+    </div>
   </div>
 
   <footer>Fresh Voltage drops every Monday ⚡<br>Heat Check updates weekly 🔥</footer>
